@@ -1,0 +1,12 @@
+# Compilados
+build/
+*.class
+
+# Archivos comprimidos
+*.zip
+
+# PDFs
+*.pdf
+
+# NetBeans privados
+nbproject/private/
